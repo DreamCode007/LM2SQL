@@ -2,7 +2,7 @@ import sqlite3
 import os
 from groq import Groq
 
-GROQ_API_KEY = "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"
+GROQ_API_KEY = "API_KEY"
 DB_PATH = "chinook.db"
 
 # Configure the Groq Client

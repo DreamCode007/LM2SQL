@@ -3,7 +3,7 @@ import json
 from groq import Groq
 
 # --- CONFIGURATION ---
-GROQ_API_KEY = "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"
+GROQ_API_KEY = "API_KEY"
 DB_PATH = "chinook.db"
 
 client = Groq(api_key=GROQ_API_KEY)
